@@ -1,0 +1,435 @@
+.gridview-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f7fafc;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1c1c1c;
+}
+
+.gridview-page * {
+  box-sizing: border-box;
+}
+
+.gridview-page a {
+  text-decoration: none;
+}
+
+.gridview-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 18px 16px 0;
+}
+
+.gridview-breadcrumb {
+  color: #8b96a5;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.gridview-breadcrumb span {
+  margin: 0 8px;
+  color: #b5bdc8;
+}
+
+.gridview-layout {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.gridview-sidebar {
+  background-color: transparent;
+}
+
+.gridview-filter-block {
+  padding: 14px 0;
+  border-top: 1px solid #dee2e7;
+}
+
+.gridview-filter-block:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.gridview-filter-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #1c1c1c;
+}
+
+.gridview-filter-block a,
+.gridview-filter-block label {
+  display: block;
+  color: #505050;
+  font-size: 13px;
+  margin-bottom: 9px;
+  text-decoration: none;
+}
+
+.gridview-filter-block input {
+  margin-right: 8px;
+  accent-color: #127fff;
+}
+
+.gridview-see-all {
+  color: #0d6efd !important;
+  margin-top: 4px;
+}
+
+.gridview-filter-line {
+  height: 44px;
+  border-top: 1px solid #dee2e7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #1c1c1c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.gridview-products-area {
+  min-width: 0;
+}
+
+.gridview-toolbar {
+  height: 52px;
+  background-color: #ffffff;
+  border: 1px solid #dee2e7;
+  border-radius: 6px;
+  padding: 0 12px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gridview-toolbar p {
+  margin: 0;
+  font-size: 14px;
+  color: #1c1c1c;
+}
+
+.gridview-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.gridview-toolbar-actions label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #505050;
+  font-size: 13px;
+}
+
+.gridview-toolbar-actions input {
+  accent-color: #127fff;
+}
+
+.gridview-toolbar-actions select {
+  width: 130px;
+  height: 34px;
+  border: 1px solid #dee2e7;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #1c1c1c;
+  padding: 0 8px;
+  outline: none;
+}
+
+.gridview-toolbar-actions button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #dee2e7;
+  background-color: #ffffff;
+  color: #1c1c1c;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.gridview-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.gridview-tags span {
+  height: 28px;
+  border: 1px solid #0d6efd;
+  border-radius: 5px;
+  background-color: #ffffff;
+  color: #505050;
+  padding: 5px 10px;
+  font-size: 13px;
+}
+
+.gridview-tags a {
+  color: #0d6efd;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.gridview-product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gridview-card {
+  background-color: #ffffff;
+  border: 1px solid #dee2e7;
+  border-radius: 6px;
+  overflow: hidden;
+  min-height: 332px;
+}
+
+.gridview-card-image {
+  height: 220px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gridview-card-image img {
+  max-width: 100%;
+  max-height: 190px;
+  object-fit: contain;
+  display: block;
+}
+
+.gridview-card-content {
+  padding: 12px 14px 16px;
+}
+
+.gridview-price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.gridview-price-row strong {
+  font-size: 17px;
+  color: #1c1c1c;
+  margin-right: 7px;
+}
+
+.gridview-price-row span {
+  color: #8b96a5;
+  font-size: 13px;
+  text-decoration: line-through;
+}
+
+.gridview-price-row button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #dee2e7;
+  background-color: #ffffff;
+  color: #0d6efd;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.gridview-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.gridview-rating span {
+  color: #ff9017;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.gridview-rating b {
+  color: #ff9017;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.gridview-card-content p {
+  margin: 0;
+  color: #505050;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* For IphoneRed.png because text is already inside image */
+.image-only-card {
+  min-height: 332px;
+}
+
+.image-only-card .gridview-card-image {
+  height: 332px;
+  padding: 0;
+}
+
+.image-only-card .gridview-card-image img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: contain;
+  display: block;
+}
+
+.gridview-pagination-row {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  margin: 20px 0 60px;
+}
+
+.gridview-pagination-row select {
+  height: 34px;
+  border: 1px solid #dee2e7;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #1c1c1c;
+  padding: 0 8px;
+  outline: none;
+}
+
+.gridview-pagination {
+  display: flex;
+}
+
+.gridview-pagination button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #dee2e7;
+  background-color: #ffffff;
+  color: #505050;
+  cursor: pointer;
+}
+
+.gridview-pagination button + button {
+  border-left: none;
+}
+
+.gridview-pagination .active {
+  background-color: #eff2f4;
+  color: #1c1c1c;
+}
+
+/* Newsletter */
+
+.newsletter-section {
+  margin-top: 0;
+  padding: 34px 16px;
+  background-color: #eff2f4;
+  text-align: center;
+}
+
+.newsletter-section h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1c1c1c;
+}
+
+.newsletter-section p {
+  margin: 6px 0 18px;
+  color: #606060;
+  font-size: 14px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.newsletter-form input {
+  width: 300px;
+  height: 40px;
+  border: 1px solid #dee2e7;
+  border-radius: 6px;
+  padding: 0 12px;
+  outline: none;
+  background-color: #ffffff;
+  color: #1c1c1c;
+  font-size: 14px;
+}
+
+.newsletter-form input::placeholder {
+  color: #8b96a5;
+}
+
+.newsletter-form button {
+  height: 40px;
+  border: none;
+  border-radius: 6px;
+  background-color: #127fff;
+  color: #ffffff;
+  padding: 0 18px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .gridview-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .gridview-sidebar {
+    display: none;
+  }
+
+  .gridview-toolbar {
+    height: auto;
+    padding: 12px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .gridview-toolbar-actions {
+    flex-wrap: wrap;
+  }
+
+  .gridview-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .gridview-container {
+    padding: 12px;
+  }
+
+  .gridview-product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gridview-card-image {
+    height: 200px;
+  }
+
+  .image-only-card .gridview-card-image {
+    height: 300px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form input,
+  .newsletter-form button {
+    width: 100%;
+    max-width: 320px;
+  }
+}
