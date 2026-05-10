@@ -12,7 +12,7 @@
   padding: 16px 16px 0;
 }
 
-/* Hero */
+
 
 .hero-section {
   display: grid;
@@ -94,7 +94,7 @@
   cursor: pointer;
 }
 
-/* Hero Right Cards */
+
 
 .hero-side {
   display: flex;
@@ -168,7 +168,7 @@
   background-color: #55bdc3;
 }
 
-/* Deals */
+
 
 .deals-section {
   display: grid;
@@ -252,7 +252,7 @@
   font-size: 13px;
 }
 
-/* Product Sections */
+
 
 .product-section {
   display: grid;
@@ -305,7 +305,7 @@
   display: block;
 }
 
-/* Inquiry */
+
 
 .inquiry-section {
   margin-top: 20px;
@@ -388,7 +388,7 @@
   cursor: pointer;
 }
 
-/* Recommended */
+
 
 .recommended-section {
   margin-top: 24px;
@@ -423,7 +423,7 @@
   display: block;
 }
 
-/* Services */
+
 
 .services-section {
   margin-top: 26px;
@@ -493,7 +493,7 @@
   object-fit: contain;
 }
 
-/* Regions */
+
 
 .regions-section {
   margin-top: 26px;
@@ -529,7 +529,7 @@
   color: #8b96a5;
 }
 
-/* Newsletter */
+
 
 .newsletter-section {
   margin-top: 36px;
@@ -594,7 +594,7 @@
   background-color: #0d6efd;
 }
 
-/* Responsive */
+
 
 @media (max-width: 992px) {
   .hero-section {

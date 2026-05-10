@@ -317,7 +317,7 @@
   color: #1c1c1c !important;
 }
 
-/* Newsletter */
+
 
 .newsletter-section {
   margin-top: 10px;
@@ -373,7 +373,7 @@
   cursor: pointer;
 }
 
-/* Responsive */
+
 
 @media (max-width: 992px) {
   .list-layout {
